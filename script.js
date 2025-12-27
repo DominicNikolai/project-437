@@ -1,6 +1,3 @@
-/*--------------------
-Settings
---------------------*/
 let canvas = document.getElementById('mitosys'),
   ctx = canvas.getContext('2d'),
   winW = (canvas.width = window.innerWidth),
