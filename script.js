@@ -50,9 +50,6 @@ class Ball {
   }
 }
 
-/*--------------------
-Gradient BG
---------------------*/
 const gradientBg = (x, y, r) => {
   bg = ctx.createRadialGradient(x - r / 3, y - r / 7, 0, x, y, r);
   bg.addColorStop(0, '#fff');
