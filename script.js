@@ -57,9 +57,6 @@ const gradientBg = (x, y, r) => {
   return bg;
 };
 
-/*--------------------
-Distance
---------------------*/
 const dist = (p1, p2) => {
   const dx = p2.x - p1.x;
   const dy = p2.y - p1.y;
