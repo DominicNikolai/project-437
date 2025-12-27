@@ -7,9 +7,6 @@ let canvas = document.getElementById('mitosys'),
   maxBalls = 10,
   easing = 1 / 10;
 
-/*--------------------
-Balls
---------------------*/
 class Ball {
   constructor(options) {
     Object.assign(this, options);
